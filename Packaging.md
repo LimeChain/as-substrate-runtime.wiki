@@ -11,7 +11,7 @@ Runtime
 │   └───core-modules       
 │   └───core-utils         
 │   └───models              
-│   └───modules        <--- Modules package. Contains the top-level "pallets" used in the Runtime f.e Balances Module or Aura module
+│   └───modules        <--- Modules package. Contains the top-level "pallets" used in the Runtime
 │       └───balances       
 │       ....
 │
